@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Web Framework - Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Simple Web Framework</h1>
+        <p class="subtitle">A lightweight Java web framework for REST services and static files</p>
+        
+        <div class="section">
+            <h2>REST Services Examples</h2>
+            
+            <div class="example">
+                <h3>1. Hello Service</h3>
+                <p>Try: <code>/App/hello?name=Pedro</code></p>
+                <input type="text" id="nameInput" placeholder="Enter your name" value="Pedro">
+                <button onclick="testHello()">Test Hello</button>
+                <div id="helloResult" class="result"></div>
+            </div>
+            
+            <div class="example">
+                <h3>2. Pi Value Service</h3>
+                <p>Try: <code>/App/pi</code></p>
+                <button onclick="testPi()">Get Pi Value</button>
+                <div id="piResult" class="result"></div>
+            </div>
+            
+            <div class="example">
+                <h3>3. Sine Function</h3>
+                <p>Try: <code>/App/sin?degrees=90</code></p>
+                <input type="number" id="sinInput" placeholder="Enter degrees" value="90">
+                <button onclick="testSin()">Calculate Sin</button>
+                <div id="sinResult" class="result"></div>
+            </div>
+            
+            <div class="example">
+                <h3>4. Cosine Function</h3>
+                <p>Try: <code>/App/cos?degrees=0</code></p>
+                <input type="number" id="cosInput" placeholder="Enter degrees" value="0">
+                <button onclick="testCos()">Calculate Cos</button>
+                <div id="cosResult" class="result"></div>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Framework Features</h2>
+            <ul>
+                <li>Define REST services using lambda functions</li>
+                <li>Extract query parameters from requests</li>
+                <li>Serve static files (HTML, CSS, JS, images)</li>
+                <li>Simple and intuitive API</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
